@@ -14,8 +14,13 @@ const linkCategories = [
     title: "Local Radio Clubs",
     links: [
       { name: 'Bay Area Educational Amateur Radio Society (BAEARS)', url: 'http://www.baears.com/' },
-      { name: 'Half Moon Bay Amateur Radio Club', url: 'http://www.hmbarc.org/' },
+      { name: 'Fremont Amateur Radio Club', url: 'http://www.fremontarc.org/' },
+      { name: 'Livermore-Amador Valley Amateur Radio Club', url: 'http://www.lavarc.org/' },
+      { name: 'Milpitas Amateur Radio Club', url: 'http://www.milpitasarc.org/' },
       { name: 'Mount Diablo Radio Club -- W6CX', url: 'http://www.mdarc.org/' },
+      { name: 'Mountain View Amateur Radio Club', url: 'http://www.mvarc.org/' },
+      { name: 'North Peninsula Amateur Radio Club', url: 'http://www.nparc.org/' },
+      { name: 'Half Moon Bay Amateur Radio Club', url: 'http://www.hmbarc.org/' },
       { name: 'Palo Alto Amateur Radio Association -- W6CF', url: 'http://www.paara.org/' },
       { name: 'QCWA Chapter 11 Organization', url: 'http://www.qsl.net/qcwa-11/' },
       { name: 'San Bruno Amateur Radio Club', url: 'http://sbamradio.org/' },
@@ -34,10 +39,14 @@ const linkCategories = [
       { name: 'National Oceanic and Atmospheric Administration', url: 'http://www.noaa.gov/' },
       { name: 'Northern Amateur Relay Council of California Inc.', url: 'http://www.narcc.org/' },
       { name: 'Pacifica CERT', url: 'https://www.cityofpacifica.org/departments/police/natural-disasters/cert' },
-      { name: 'San Mateo County Sheriffs Office of Emergency Services ~ 2019 Plan', 
-        url: 'https://smso-scu.org/download/smso-ham-2019-final.pdf' },
-      { name: 'San Mateo County Sheriffs Office of Emergency Services ~ 2017 Plan', 
-        url: 'https://k6mpn.org/training/resources/SMSO-Ham-Band-Plan_2017_r18-FINAL.pdf' },
+      {
+        name: 'San Mateo County Sheriffs Office of Emergency Services ~ 2019 Plan',
+        url: 'https://smso-scu.org/download/smso-ham-2019-final.pdf'
+      },
+      {
+        name: 'San Mateo County Sheriffs Office of Emergency Services ~ 2017 Plan',
+        url: 'https://k6mpn.org/training/resources/SMSO-Ham-Band-Plan_2017_r18-FINAL.pdf'
+      },
       { name: 'San Mateo County ACS Radio Plan', url: 'http://www.blackberryreact.org/sm-co-freqs.html' },
       { name: 'South County Amateur Radio Emergency Services (SCARES)', url: 'K6MPN.ORG' },
       { name: 'USGS - National Earthquake Information Center', url: 'https://earthquake.usgs.gov/earthquakes/' },
