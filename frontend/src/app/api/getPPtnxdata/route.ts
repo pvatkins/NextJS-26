@@ -50,7 +50,7 @@ export async function GET(request: NextRequest) {
           pp_id,
           pp_total
         FROM pp_tnx
-        WHERE transaction_status = 'posted'
+        WHERE myindex > 792 AND transaction_status = 'posted'
         ORDER BY myindex DESC
         LIMIT 12
       `)
